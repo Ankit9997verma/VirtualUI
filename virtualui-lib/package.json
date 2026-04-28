@@ -1,0 +1,23 @@
+{
+  "name": "virtual-ai-ui-library",
+  "version": "1.0.0",
+  "description": "Virtual UI react component library",
+  "license": "ISC",
+  "author": "Ankit",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "files": ["dist"],               
+  "scripts": {
+    "build": "tsup"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "dependencies": {
+    "react": "^19.2.5"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
